@@ -1,0 +1,22 @@
+{
+  "name": "beginner-calculator",
+  "version": "1.0.0",
+  "description": "A simple calculator built with React",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.22.0",
+    "@babel/preset-react": "^7.22.0",
+    "babel-standalone": "^7.22.0"
+  },
+  "keywords": ["react", "calculator", "beginner"],
+  "author": "",
+  "license": "MIT"
+}
